@@ -1,0 +1,103 @@
+name: Weekly long-form
+
+on:
+  schedule:
+    - cron: "0 8 * * 5" # Friday 08:00 UTC
+  workflow_dispatch:
+    inputs:
+      auto:
+        description: "Draft + publish in one run (skip the separate approval)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-longform
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    env:
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      PLAYLIST_BODY: ${{ secrets.PLAYLIST_BODY }}
+      PLAYLIST_TECHVS: ${{ secrets.PLAYLIST_TECHVS }}
+      PLAYLIST_FUTURE: ${{ secrets.PLAYLIST_FUTURE }}
+      PLAYLIST_MYTH: ${{ secrets.PLAYLIST_MYTH }}
+      PLAYLIST_BIOHACK: ${{ secrets.PLAYLIST_BIOHACK }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Draft one long-form idea
+        run: python -m src.pipeline draft longform
+      - name: Auto-publish if enabled
+        env:
+          AUTO_INPUT: ${{ github.event.inputs.auto }}
+        run: |
+          AUTO_CFG=$(python -c "import yaml; print(str(yaml.safe_load(open('config/schedule.yaml'))['approval_gate']['auto_publish']).lower())")
+          echo "auto input=${AUTO_INPUT:-false} auto config=${AUTO_CFG}"
+          if [ "${AUTO_INPUT:-false}" = "true" ] || [ "$AUTO_CFG" = "true" ]; then
+            python -m src.pipeline approve longform --ensure
+          else
+            echo "Approval gate: idea drafted. Run this workflow manually to publish."
+          fi
+      - name: Commit pipeline state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ideas.json data/published.json
+          git diff --cached --quiet || git commit -m "chore: weekly long-form state"
+          git push origin HEAD:main
+
+  publish:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Approve and publish
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PLAYLIST_BODY: ${{ secrets.PLAYLIST_BODY }}
+          PLAYLIST_TECHVS: ${{ secrets.PLAYLIST_TECHVS }}
+          PLAYLIST_FUTURE: ${{ secrets.PLAYLIST_FUTURE }}
+          PLAYLIST_MYTH: ${{ secrets.PLAYLIST_MYTH }}
+          PLAYLIST_BIOHACK: ${{ secrets.PLAYLIST_BIOHACK }}
+        run: |
+          if [ "${{ github.event.inputs.auto }}" = "true" ]; then
+            python -m src.pipeline approve longform --ensure
+          else
+            python -m src.pipeline approve longform
+          fi
+      - name: Commit pipeline state
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ideas.json data/published.json
+          git diff --cached --quiet || git commit -m "chore: publish long-form"
+          git push origin HEAD:main

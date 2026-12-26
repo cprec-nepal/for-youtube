@@ -29,16 +29,29 @@ def get_service():
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
 
-def next_slot(mode: str) -> dt.datetime:
-    """Long-form: next Friday 16:00 UTC. Shorts: next 16:00 UTC slot."""
+def next_slot(mode: str, now: dt.datetime | None = None) -> dt.datetime:
+    """Return the next future publishing slot in UTC.
+
+    Long-form uses the configured weekday/time, including today when the slot
+    is still ahead (the Friday cron runs before its 16:00 publishing slot).
+    Shorts use the next day's 16:00 UTC slot.
+    """
     sched = config.load_schedule()
-    now = dt.datetime.now(dt.timezone.utc)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    if now.tzinfo is None:
+        now = now.replace(tzinfo=dt.timezone.utc)
+    else:
+        now = now.astimezone(dt.timezone.utc)
     if mode == "longform":
         days_ahead = (sched["longform"]["weekday"] - now.weekday()) % 7
-        slot = now + dt.timedelta(days=days_ahead or 7)
-        return slot.replace(hour=sched["longform"]["hour_utc"],
-                            minute=sched["longform"]["minute_utc"],
-                            second=0, microsecond=0)
+        slot = (now + dt.timedelta(days=days_ahead)).replace(
+            hour=sched["longform"]["hour_utc"],
+            minute=sched["longform"]["minute_utc"],
+            second=0, microsecond=0,
+        )
+        if slot <= now:
+            slot += dt.timedelta(days=7)
+        return slot
     slot = now + dt.timedelta(days=1)
     return slot.replace(hour=16, minute=0, second=0, microsecond=0)
 

@@ -5,8 +5,10 @@ import os
 from pathlib import Path
 
 import yaml
+from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
 CONFIG = ROOT / "config"
 DATA = ROOT / "data"
 ASSETS = DATA / "assets"

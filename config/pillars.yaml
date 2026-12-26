@@ -16,7 +16,7 @@ pillars:
     voice: "Wearables, sleep tech, HRV, posture — what the gadget on your wrist actually knows."
     title_templates:
       - "What Your {thing} Knows About You (That You Don't)"
-      - "I Wore a {thing} for 30 Days — Here's What Happened"
+      - "{thing}: I Tested It for 30 Days — Here's What Happened"
       - "{thing} Decoded: What the Data Actually Means"
     topics:
       - smartwatch sleep tracking
@@ -32,7 +32,7 @@ pillars:
     color: "#7C3AED"
     voice: "Self-experiment challenges: what screens, apps and habits actually do to your body."
     title_templates:
-      - "What {duration} of {thing} Did to My {body_part}"
+      - "{thing}: What Happened After {duration}"
       - "I Tried {trend} for 30 Days (Science vs Hype)"
       - "{thing}: Does It Actually Work? We Tested It"
     topics:
@@ -50,8 +50,8 @@ pillars:
     voice: "AI doctors, robot surgery, brain-computer interfaces — the future, explained simply."
     title_templates:
       - "{thing} Explained — Simply"
-      - "AI Tried to {task} — Here's What Happened"
-      - "The Future of {field} Is Already Here"
+      - "{thing}: AI in Medicine — Here's What Happened"
+      - "The Future of {thing} Is Already Here"
     topics:
       - AI diagnosis
       - robot surgery
@@ -66,7 +66,7 @@ pillars:
     color: "#DC2626"
     voice: "Fact-checking the health advice teens actually see on TikTok and YouTube."
     title_templates:
-      - "{n} TikTok Health Myths, Fact-Checked by Science"
+      - "Myth Check: {topic} — What the Evidence Says"
       - "Does {claim} Actually Work? Let's Decode It"
       - "The Truth About {topic}"
     topics:
@@ -84,7 +84,7 @@ pillars:
     voice: "Safe, evidence-based optimization for students: sleep, focus, energy."
     title_templates:
       - "A Student's Science-Based Guide to {goal}"
-      - "How to {goal} (Neuroscience-Backed)"
+      - "{goal}: A Neuroscience-Backed Guide"
       - "{thing}: Hype or Help? I Tested 30 Days"
     topics:
       - better sleep

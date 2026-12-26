@@ -24,21 +24,24 @@ def generate_music(duration: float, out_path: Path, bpm: float = 72.0) -> Path:
     total = int(sr * max(duration, 4.0))
     t = np.arange(total) / sr
 
-    chords = [
+    chords = np.array([
         [261.63, 329.63, 392.00, 493.88],  # Cmaj7
         [220.00, 261.63, 329.63, 392.00],  # Am7
         [174.61, 220.00, 261.63, 349.23],  # Fmaj7
         [196.00, 246.94, 293.66, 392.00],  # G
-    ]
+    ])
     seg = int(sr * (60.0 / bpm) * 4)  # one chord per 4 beats
-    mix = np.zeros(total, dtype=np.float64)
-    for i in range(total):
-        chord = chords[(i // seg) % len(chords)]
-        s = 0.0
-        for f in chord:
-            s += np.sin(2 * np.pi * f * t[i])
-            s += 0.35 * np.sin(2 * np.pi * f * 2 * t[i])
-        mix[i] = s / (len(chord) * 1.35)
+    # Vectorised per chord segment: keeps memory small and renders in seconds
+    # instead of minutes for a 10-minute video.
+    parts: list[np.ndarray] = []
+    for start in range(0, total, seg):
+        n = min(seg, total - start)
+        f = chords[(start // seg) % len(chords)]
+        phase = np.outer((start + np.arange(n)) / sr, f)
+        s = np.sin(2 * np.pi * phase).sum(axis=1)
+        s += 0.35 * np.sin(4 * np.pi * phase).sum(axis=1)
+        parts.append(s / (len(f) * 1.35))
+    mix = np.concatenate(parts).astype(np.float64)
 
     # slow tremolo + fade in/out
     trem = 0.75 + 0.25 * np.sin(2 * np.pi * 0.15 * t)

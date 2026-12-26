@@ -1,0 +1,32 @@
+# Publishing schedule and pipeline behaviour.
+# Times are UTC. Friday 16:00 UTC is the peak kids/teens window (2026 data).
+
+longform:
+  weekday: 4          # Monday=0 ... Friday=4
+  hour_utc: 16
+  minute_utc: 0
+  min_minutes: 8
+  max_minutes: 12
+  words_min: 900
+  words_max: 1200
+
+shorts:
+  per_run: 2          # Shorts produced per daily run
+  target_seconds: 45  # 20-60s sweet spot
+  words_min: 110
+  words_max: 170
+
+approval_gate:
+  # true  = drafts wait for a human to click "Run workflow" (workflow_dispatch)
+  # false = AI drafts, produces and publishes with no human in the loop
+  auto_publish: false
+
+youtube:
+  playlist_per_pillar: true
+  notify_subscribers: false   # scheduled uploads notify by default; keep false to be safe
+  default_tags:
+    - healthtech
+    - health tech
+    - teens
+    - science
+    - explained

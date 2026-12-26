@@ -1,0 +1,96 @@
+# HealthTech Decoded — content pillars
+# Every video must belong to exactly one pillar. This keeps the algorithm
+# confident about the channel and keeps the bot on-brand.
+
+channel:
+  name: HealthTech Decoded
+  promise: "We decode how technology is changing your body and brain — with real science."
+  audience: "Teens 13-19 (kid-safe for 11+)"
+  language: en-US
+  category_id: "27" # Education
+
+pillars:
+  - id: body
+    name: Body Decoded
+    color: "#0B5FFF"
+    voice: "Wearables, sleep tech, HRV, posture — what the gadget on your wrist actually knows."
+    title_templates:
+      - "What Your {thing} Knows About You (That You Don't)"
+      - "I Wore a {thing} for 30 Days — Here's What Happened"
+      - "{thing} Decoded: What the Data Actually Means"
+    topics:
+      - smartwatch sleep tracking
+      - heart rate variability
+      - smart posture trainer
+      - fitness band accuracy
+      - smart ring review
+      - continuous glucose monitor
+      - sleep tracker comparison
+
+  - id: techvs
+    name: Tech vs. You
+    color: "#7C3AED"
+    voice: "Self-experiment challenges: what screens, apps and habits actually do to your body."
+    title_templates:
+      - "What {duration} of {thing} Did to My {body_part}"
+      - "I Tried {trend} for 30 Days (Science vs Hype)"
+      - "{thing}: Does It Actually Work? We Tested It"
+    topics:
+      - screen time before bed
+      - blue light glasses
+      - phone-free mornings
+      - social media detox
+      - cold showers
+      - digital eye strain
+      - notification overload
+
+  - id: future
+    name: Future of Medicine
+    color: "#059669"
+    voice: "AI doctors, robot surgery, brain-computer interfaces — the future, explained simply."
+    title_templates:
+      - "{thing} Explained — Simply"
+      - "AI Tried to {task} — Here's What Happened"
+      - "The Future of {field} Is Already Here"
+    topics:
+      - AI diagnosis
+      - robot surgery
+      - 3D printed organs
+      - brain computer interface
+      - AI mental health chatbots
+      - telemedicine
+      - CRISPR gene editing
+
+  - id: myth
+    name: Myth Decoder
+    color: "#DC2626"
+    voice: "Fact-checking the health advice teens actually see on TikTok and YouTube."
+    title_templates:
+      - "{n} TikTok Health Myths, Fact-Checked by Science"
+      - "Does {claim} Actually Work? Let's Decode It"
+      - "The Truth About {topic}"
+    topics:
+      - you only use 10 percent of your brain
+      - energy drinks and teen bodies
+      - text neck
+      - brain rot
+      - detox teas
+      - nootropics for students
+      - sleep myths
+
+  - id: biohack
+    name: Biohack Lab
+    color: "#D97706"
+    voice: "Safe, evidence-based optimization for students: sleep, focus, energy."
+    title_templates:
+      - "A Student's Science-Based Guide to {goal}"
+      - "How to {goal} (Neuroscience-Backed)"
+      - "{thing}: Hype or Help? I Tested 30 Days"
+    topics:
+      - better sleep
+      - focus and concentration
+      - morning routine
+      - breathing techniques
+      - exercise for the brain
+      - hydration and cognition
+      - exam season stress

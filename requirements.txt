@@ -1,0 +1,19 @@
+# HealthTech Decoded bot — Python dependencies
+# Core pipeline
+edge-tts>=6.1.0          # free neural TTS (default voice)
+numpy>=1.26.0
+Pillow>=10.0.0
+PyYAML>=6.0.0
+requests>=2.31.0
+pytrends>=4.9.0          # Google Trends topic research (optional but recommended)
+
+# Script generation (optional — template fallback works without it)
+anthropic>=0.40.0
+
+# YouTube publishing
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.1.0
+google-auth>=2.23.0
+
+# ffmpeg binary (used for rendering, muxing and probing)
+imageio-ffmpeg>=0.4.9

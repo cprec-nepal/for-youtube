@@ -102,7 +102,7 @@ STRUCTURE = [
 ]
 
 
-def generate_with_template(pillar: dict, topic: str, mode: dict | str, voice: str) -> dict:
+def generate_with_template(pillar: dict, topic: str, mode: str, voice: str) -> dict:
     rnd = random.Random(f"{pillar['id']}:{topic}")
     mode_str = mode if isinstance(mode, str) else "longform"
     opener = rnd.choice(OPENERS).format(topic=topic)
@@ -120,7 +120,7 @@ def generate_with_template(pillar: dict, topic: str, mode: dict | str, voice: st
         title = rnd.choice(pillar["title_templates"]).format(
             thing=topic.title(), topic=topic.title(), trend=topic.title(),
             claim=topic, body_part="sleep", duration="2 Hours", n=rnd.randint(3, 7),
-            field="Medicine", task="Diagnose Me")
+            field="Medicine", task="Diagnose Me", goal=topic.title())
     except (KeyError, IndexError):
         title = f"{topic.title()} Decoded"
 

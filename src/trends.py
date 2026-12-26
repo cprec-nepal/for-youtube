@@ -52,10 +52,7 @@ def trending_topics() -> list[str]:
 
 def pick_topic(pillar: dict, used: list[str], rnd: random.Random) -> str:
     """Pick a fresh topic for a pillar: trends first, curated bank second."""
-    candidates = []
-    for t in trending_topics():
-        if pillar["id"] in ("body", "techvs", "future", "myth", "biohack"):
-            candidates.append(t)
+    candidates = list(trending_topics())
     candidates += list(pillar.get("topics", []))
     candidates = [c for c in candidates if c.lower() not in {u.lower() for u in used}]
     if not candidates:

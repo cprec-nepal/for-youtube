@@ -17,8 +17,8 @@ shorts:
   words_max: 170
 
 approval_gate:
-  # true  = drafts wait for a human to click "Run workflow" (workflow_dispatch)
-  # false = AI drafts, produces and publishes with no human in the loop
+  # true  = automatically produce and publish each draft (no human approval)
+  # false = draft and wait for a human to click "Run workflow" (workflow_dispatch)
   auto_publish: false
 
 youtube:

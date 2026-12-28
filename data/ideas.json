@@ -85,6 +85,92 @@
           "caption": "The bottom line"
         }
       ]
+    },
+    {
+      "id": "b2016a824e",
+      "mode": "shorts",
+      "pillar_id": "future",
+      "pillar_name": "Future of Medicine",
+      "topic": "robot surgery",
+      "status": "drafted",
+      "created_at": "2026-12-28T22:11:56.645681+00:00",
+      "draft_source": "template",
+      "title": "Robot Surgery Explained — Simply",
+      "description": "What if everything you assumed about robot surgery was only half the story? We decoded robot surgery with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "robot"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Robot Surgery",
+      "scenes": [
+        {
+          "narration": "What if everything you assumed about robot surgery was only half the story? First, what robot surgery actually is Start with the mechanism, not the hype.",
+          "caption": "First, what robot surgery actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
+    },
+    {
+      "id": "2b9998a822",
+      "mode": "shorts",
+      "pillar_id": "myth",
+      "pillar_name": "Myth Decoder",
+      "topic": "sleep myths",
+      "status": "drafted",
+      "created_at": "2026-12-28T22:11:56.646104+00:00",
+      "draft_source": "template",
+      "title": "Myth Check: Sleep Myths — What the Evidence Says",
+      "description": "sleep myths — decoded. Let's start with the part nobody explains. We decoded sleep myths with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "sleep"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Sleep Myths",
+      "scenes": [
+        {
+          "narration": "sleep myths — decoded. Let's start with the part nobody explains. First, what sleep myths actually is Start with the mechanism, not the hype.",
+          "caption": "First, what sleep myths actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
     }
   ]
 }

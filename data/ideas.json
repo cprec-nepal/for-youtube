@@ -171,6 +171,92 @@
           "caption": "The bottom line"
         }
       ]
+    },
+    {
+      "id": "7b94120d35",
+      "mode": "shorts",
+      "pillar_id": "biohack",
+      "pillar_name": "Biohack Lab",
+      "topic": "hydration and cognition",
+      "status": "drafted",
+      "created_at": "2026-12-29T19:47:18.709512+00:00",
+      "draft_source": "template",
+      "title": "Hydration And Cognition: A Neuroscience-Backed Guide",
+      "description": "Everyone's talking about hydration and cognition. Here's what the science actually says. We decoded hydration and cognition with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "hydration"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Hydration And Cognition",
+      "scenes": [
+        {
+          "narration": "Everyone's talking about hydration and cognition. Here's what the science actually says. First, what hydration and cognition actually is Start with the mechanism, not the hype.",
+          "caption": "First, what hydration and cognition actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
+    },
+    {
+      "id": "6964437b01",
+      "mode": "shorts",
+      "pillar_id": "body",
+      "pillar_name": "Body Decoded",
+      "topic": "fitness band accuracy",
+      "status": "drafted",
+      "created_at": "2026-12-29T19:47:18.710257+00:00",
+      "draft_source": "template",
+      "title": "Fitness Band Accuracy: I Tested It for 30 Days — Here's What Happened",
+      "description": "Here's something most people get wrong about fitness band accuracy. We decoded fitness band accuracy with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "fitness"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Fitness Band Accuracy",
+      "scenes": [
+        {
+          "narration": "Here's something most people get wrong about fitness band accuracy. First, what fitness band accuracy actually is Start with the mechanism, not the hype.",
+          "caption": "First, what fitness band accuracy actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
     }
   ]
 }

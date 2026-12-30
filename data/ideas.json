@@ -257,6 +257,92 @@
           "caption": "The bottom line"
         }
       ]
+    },
+    {
+      "id": "0fefabbe15",
+      "mode": "shorts",
+      "pillar_id": "techvs",
+      "pillar_name": "Tech vs. You",
+      "topic": "cold showers",
+      "status": "drafted",
+      "created_at": "2026-12-30T19:16:32.940516+00:00",
+      "draft_source": "template",
+      "title": "Cold Showers: What Happened After 2 Hours",
+      "description": "What if everything you assumed about cold showers was only half the story? We decoded cold showers with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "cold"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Cold Showers",
+      "scenes": [
+        {
+          "narration": "What if everything you assumed about cold showers was only half the story? First, what cold showers actually is Start with the mechanism, not the hype.",
+          "caption": "First, what cold showers actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
+    },
+    {
+      "id": "ce7cff00e2",
+      "mode": "shorts",
+      "pillar_id": "future",
+      "pillar_name": "Future of Medicine",
+      "topic": "telemedicine",
+      "status": "drafted",
+      "created_at": "2026-12-30T19:16:32.941151+00:00",
+      "draft_source": "template",
+      "title": "The Future of Telemedicine Is Already Here",
+      "description": "What if everything you assumed about telemedicine was only half the story? We decoded telemedicine with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "telemedicine"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Telemedicine",
+      "scenes": [
+        {
+          "narration": "What if everything you assumed about telemedicine was only half the story? First, what telemedicine actually is Start with the mechanism, not the hype.",
+          "caption": "First, what telemedicine actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
     }
   ]
 }

@@ -343,6 +343,92 @@
           "caption": "The bottom line"
         }
       ]
+    },
+    {
+      "id": "432084e7c6",
+      "mode": "shorts",
+      "pillar_id": "myth",
+      "pillar_name": "Myth Decoder",
+      "topic": "you only use 10 percent of your brain",
+      "status": "drafted",
+      "created_at": "2026-12-31T19:40:55.303202+00:00",
+      "draft_source": "template",
+      "title": "The Truth About You Only Use 10 Percent Of Your Brain",
+      "description": "I tested you only use 10 percent of your brain so you don't have to — the results surprised me. We decoded you only use 10 percent of your brain with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "you"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "You Only Use 10 Percent Of You",
+      "scenes": [
+        {
+          "narration": "I tested you only use 10 percent of your brain so you don't have to — the results surprised me. First, what you only use 10 percent of your brain actually is Start with the mechanism, not the hype.",
+          "caption": "First, what you only use 10 percent of your brain actually i"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
+    },
+    {
+      "id": "de1cb6ba6b",
+      "mode": "shorts",
+      "pillar_id": "biohack",
+      "pillar_name": "Biohack Lab",
+      "topic": "morning routine",
+      "status": "drafted",
+      "created_at": "2026-12-31T19:40:55.304072+00:00",
+      "draft_source": "template",
+      "title": "Morning Routine: A Neuroscience-Backed Guide",
+      "description": "Everyone's talking about morning routine. Here's what the science actually says. We decoded morning routine with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "morning"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Morning Routine",
+      "scenes": [
+        {
+          "narration": "Everyone's talking about morning routine. Here's what the science actually says. First, what morning routine actually is Start with the mechanism, not the hype.",
+          "caption": "First, what morning routine actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
     }
   ]
 }

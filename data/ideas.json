@@ -429,6 +429,53 @@
           "caption": "The bottom line"
         }
       ]
+    },
+    {
+      "id": "943e4db7dc",
+      "mode": "longform",
+      "pillar_id": "body",
+      "pillar_name": "Body Decoded",
+      "topic": "heart rate variability",
+      "status": "drafted",
+      "created_at": "2027-01-01T16:32:46.698570+00:00",
+      "draft_source": "template",
+      "title": "What Your Heart Rate Variability Knows About You (That You Don't)",
+      "description": "Here's something most people get wrong about heart rate variability. We decoded heart rate variability with real sources — no hype, no fear. Sources listed below. New episodes every week.",
+      "tags": [
+        "healthtech",
+        "health tech",
+        "teens",
+        "science",
+        "explained",
+        "heart"
+      ],
+      "sources": [
+        "Peer-reviewed study — replace with a real citation before publishing",
+        "Authoritative health body — replace with a real citation before publishing"
+      ],
+      "thumbnail_text": "Heart Rate Variability",
+      "scenes": [
+        {
+          "narration": "Here's something most people get wrong about heart rate variability. First, what heart rate variability actually is Start with the mechanism, not the hype.",
+          "caption": "First, what heart rate variability actually is"
+        },
+        {
+          "narration": "What the research found Cite the studies, give the numbers.",
+          "caption": "What the research found"
+        },
+        {
+          "narration": "Why this matters for you Connect it to a teen's daily life.",
+          "caption": "Why this matters for you"
+        },
+        {
+          "narration": "What the limits are Every study has them — say so plainly.",
+          "caption": "What the limits are"
+        },
+        {
+          "narration": "The bottom line One clear takeaway, no fear, no miracle claims.",
+          "caption": "The bottom line"
+        }
+      ]
     }
   ]
 }
